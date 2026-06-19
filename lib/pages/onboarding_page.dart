@@ -38,7 +38,7 @@ class OnboardingPage extends StatelessWidget {
               style: GoogleFonts.poppins(fontSize: 16),
               ),
               SizedBox(height: 30,),
-              CustomButton(textButton: "sableng" , onPressed: (){
+              CustomButton(textButton: "Start" , onPressed: (){
                 Navigator.push(context, MaterialPageRoute(builder: (context)=> HomePage())
                 );
               

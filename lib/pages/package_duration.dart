@@ -41,7 +41,7 @@ class PackageDuration extends StatelessWidget {
                 children: [
                   Row(
                     children: [
-                      Text("1 hour", style: GoogleFonts.poppins(
+                      Text("2 hour", style: GoogleFonts.poppins(
                         fontWeight: FontWeight.w600,
                         fontSize: 16,
                       ),

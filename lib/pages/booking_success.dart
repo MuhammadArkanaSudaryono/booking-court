@@ -66,23 +66,7 @@ class BookingSuccess extends StatelessWidget {
                             children: [
                               Text("Subtotal (2 hours)"),
                               Spacer(),
-                              Text("Rp. 105.000"),
-                            ],
-                          ),
-                          SizedBox(height: 10),
-                          Row(
-                            children: [
-                              Text("Service Fee"),
-                              Spacer(),
-                              Text("Rp. 5.000"),
-                            ],
-                          ),
-                          SizedBox(height: 10),
-                          Row(
-                            children: [
-                              Text("Service Fee"),
-                              Spacer(),
-                              Text("Rp. 5.000"),
+                              Text("Rp. 100.000"),
                             ],
                           ),
                           SizedBox(height: 10),

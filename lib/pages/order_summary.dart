@@ -44,7 +44,7 @@ class OrderSummary extends StatelessWidget {
                       children: [
                         SizedBox(height: 30),
                         Text(
-                          "Basketball Court A",
+                          "Futsal Court C",
                           style: GoogleFonts.poppins(
                             fontWeight: FontWeight.w600,
                             fontSize: 20,
@@ -65,7 +65,7 @@ class OrderSummary extends StatelessWidget {
                             ),
                             Spacer(),
                             Text(
-                              "Today,Dec 15",
+                              "Today, June 15",
                               style: GoogleFonts.poppins(
                                 fontWeight: FontWeight.w600,
                                 fontSize: 18,
@@ -136,7 +136,7 @@ class OrderSummary extends StatelessWidget {
                             ),
                             Spacer(),
                             Text(
-                              "Rp. 5000",
+                              "Rp. 5.000",
                               style: GoogleFonts.poppins(fontSize: 18),
                             ),
                           ],
@@ -205,7 +205,7 @@ class OrderSummary extends StatelessWidget {
                 SizedBox(height: 20),
                 Divider(thickness: 1),
                 CustomButton(
-                  textButton: "select",
+                  textButton: "Select",
                   onPressed: () {
                     Navigator.push(context, MaterialPageRoute(builder: (context)=> PaymentMethod()),
                     );

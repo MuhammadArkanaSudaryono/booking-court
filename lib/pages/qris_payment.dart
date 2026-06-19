@@ -25,7 +25,7 @@ class QrisPayment extends StatelessWidget {
             ],
           ),
           Text(
-            "Rp 125.000",
+            "Rp 105.000",
             style: TextStyle(fontWeight: FontWeight.bold, fontSize: 24),
           ),
 

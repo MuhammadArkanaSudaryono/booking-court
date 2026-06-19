@@ -55,7 +55,7 @@ class HomePage extends StatelessWidget {
                         Row(
                           children: [
                             Text(
-                              "futsal court A",
+                              "Futsal court C",
                               style: GoogleFonts.poppins(
                                 fontWeight: FontWeight.w600,
                                 fontSize: 16,
@@ -64,13 +64,13 @@ class HomePage extends StatelessWidget {
                             Spacer(),
                             Icon(Icons.star, color: Colors.orange),
                             Text(
-                              "4.5",
+                              "5.0",
                               style: GoogleFonts.poppins(fontWeight: FontWeight.w500),
                             ),
                           ],
                         ),
                         SizedBox(height: 5,),
-                        Text("indoor || Air conditioned",
+                        Text("Outdoor || Fresh Air",
                         style: GoogleFonts.poppins(
                           color: Colors.grey.shade600,
                           fontSize: 12,
@@ -87,7 +87,7 @@ class HomePage extends StatelessWidget {
                               ),
                             ),
                             Spacer(),
-                            CustomButton(textButton: "select", 
+                            CustomButton(textButton: "Select", 
                             onPressed: (){
                               Navigator.push(context,
                               MaterialPageRoute(builder: (context)=> PackageDuration(),
